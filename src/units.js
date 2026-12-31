@@ -108,10 +108,15 @@ const TABLE = {
   ],
   // Base: metre per second.
   speed: [
-    ['m/s', 'mps', '1'],
-    ['km/h', 'kph kmh', '1000', '3600'],
-    ['ft/s', 'fps', '0.3048'],
-    ['mph', 'mi/h', '1609.344', '3600'],
+    ['m/s', 'mps metre-per-second metres-per-second meter-per-second meters-per-second', '1'],
+    [
+      'km/h',
+      'kph kmh kilometre-per-hour kilometres-per-hour kilometer-per-hour kilometers-per-hour',
+      '1000',
+      '3600',
+    ],
+    ['ft/s', 'fps foot-per-second feet-per-second', '0.3048'],
+    ['mph', 'mi/h mile-per-hour miles-per-hour', '1609.344', '3600'],
     ['kn', 'knot kt', '1852', '3600'], // [SI]
     ['c', 'speed-of-light', '299792458'], // exact by the definition of the metre [SI]
   ],
