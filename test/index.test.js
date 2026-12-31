@@ -231,3 +231,20 @@ test('lists units by category', () => {
   );
   assert.throws(() => listUnits('constructor'), RangeError);
 });
+
+test('speeds can be spelled out', () => {
+  /** @type {[string, string][]} */
+  const cases = [
+    ['metres per second', 'm/s'],
+    ['meter per second', 'm/s'],
+    ['Kilometres per hour', 'km/h'],
+    ['kilometer-per-hour', 'km/h'],
+    ['feet per second', 'ft/s'],
+    ['foot per second', 'ft/s'],
+    ['miles per hour', 'mph'],
+    ['mile per hour', 'mph'],
+  ];
+  for (const [name, symbol] of cases) assert.equal(findUnit(name).symbol, symbol, name);
+  assert.equal(convert('60', 'miles per hour', 'kilometres per hour').text, '96.56064');
+  assert.throws(() => findUnit('miles per second'), UnitError);
+});
