@@ -9,7 +9,7 @@ It covers length, mass, temperature, area, volume, speed, time, data, pressure, 
 Requires Node.js 22 or later.
 
 ```bash
-npm install --global github:charliejamesdevzx/bboy-unit-converter#v1.0.0
+npm install --global github:charliejamesdevzx/bboy-unit-converter#v1.1.0
 ```
 
 ## Command line
